@@ -1,6 +1,9 @@
 Entsia Club 4x4 XML mapping 
 
+
 Tools: SQL server, SSIS, Excel, SSRS,PowerBI
+
+
 
 
 
@@ -44,13 +47,28 @@ A template of the XML file of club 4x4
 
 
 
+
+
+
+
+
 3. XML Mapping
+
+![image](https://user-images.githubusercontent.com/113661608/193812146-7a351417-519d-402b-89fa-32151c2d59dc.png)
+
+
+![image](https://user-images.githubusercontent.com/113661608/193812161-f61c9124-9e9b-4a91-98f2-5f08dc032450.png)
+
 
 
 
 
 
 4.Testing Data Performance
+
+
+![image](https://user-images.githubusercontent.com/113661608/193812189-569fee19-ac72-4e0a-b610-966c92bb3718.png)
+
 
 
 

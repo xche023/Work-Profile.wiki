@@ -3,6 +3,7 @@ Entsia Club 4x4 XML mapping
 Tools: SQL server, SSIS, Excel, SSRS,PowerBI
 
 
+
 1. • Understand all components of the project
 
    • Prepare clear project proposals and accurate estimates of time management and resources
@@ -25,6 +26,21 @@ A template of the XML file of club 4x4
 
 2. SSIS Package (hif_dts_xml_extract_policy_movements.dtsx)
 
+![image](https://user-images.githubusercontent.com/113661608/193811924-68dd3c9e-1106-4374-8fcd-e5978c6f9dec.png)
+
+![image](https://user-images.githubusercontent.com/113661608/193811948-4dc5e98c-8c75-43a5-b165-c50db52c0f43.png)
+
+![image](https://user-images.githubusercontent.com/113661608/193811958-f6ca6cd7-0c70-498d-91e7-0b43008b0b56.png)
+
+![image](https://user-images.githubusercontent.com/113661608/193811980-82231e5e-7944-4c7e-b3e7-2bf4b1d2b9b8.png)
+
+
+![image](https://user-images.githubusercontent.com/113661608/193811996-2df416cf-ba5f-4d35-8dae-daf4b2f63b5b.png)
+
+
+
+
+
 
 
 
@@ -32,7 +48,10 @@ A template of the XML file of club 4x4
 
 
 
+
+
 4.Testing Data Performance
+
 
 
 

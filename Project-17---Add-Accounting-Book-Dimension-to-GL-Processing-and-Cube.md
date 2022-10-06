@@ -7,8 +7,11 @@ Finance will soon be posting parallel journals to the IFRS 17 and/or IFRS 4 acco
 New table:
 HIFDW..hif_dim_general_ledger_accounting_book
 Description:
+
 Primary Accounting Book
+
 IFRS 17 
+
 IFRS 4 (IFRS 4 is an International Financial Reporting Standard issued by the International Accounting Standards Board providing guidance for the accounting of insurance contracts.)
 
 

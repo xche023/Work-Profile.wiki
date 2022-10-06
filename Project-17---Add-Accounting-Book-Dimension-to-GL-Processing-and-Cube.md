@@ -19,6 +19,9 @@ Will need to add to Extract/Conform/Delivery and include in views which feed the
 
 2. Update the SSAS Package 
 There will also be a need for a second chart of accounts hierarchy. We should make a copy of the existing and update schema so it is ready for when finance supply a structure.
+
+
+
 Step1_Add_New_Columns
  
 ![image](https://user-images.githubusercontent.com/113661608/193806457-8e8c0530-5353-442b-8b13-33892eeca127.png)

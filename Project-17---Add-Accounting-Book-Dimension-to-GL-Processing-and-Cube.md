@@ -1,6 +1,6 @@
 Project 17 - Add Accounting Book Dimension to GL Processing and Cube
 
-Tools: SSAS, SQL Server, Excel
+Tools: SSAS, SQL Server, Excel, SSRS
 
 Finance will soon be posting parallel journals to the IFRS 17 and/or IFRS 4 accounting books in Netsuite. There is another Primary Accounting Book label which could be used (I think for historic data). The example presented by Netsuite showed 3 pair postings by accounting book. We need to add this dimension to the GL cube so finance can filter. 
 
@@ -64,10 +64,14 @@ Step11_create_PivotTable
 ![image](https://user-images.githubusercontent.com/113661608/193806695-eff8550a-1f59-43fa-8c49-b0da1bf79f06.png)
 
 
-3. Create a new dimension
+3. Create new dimension
  
  
 ![image](https://user-images.githubusercontent.com/113661608/193806729-c49796f4-048d-4434-b1fb-3ca4005f7e49.png)
 ![image](https://user-images.githubusercontent.com/113661608/193806778-44bf4acf-9e48-4fde-9acd-1cfc3d36714e.png)
 
 
+4. Create SSRS report
+
+
+![image](https://user-images.githubusercontent.com/113661608/194207743-d72b56d6-f957-4749-ab3b-d392183d88f9.png)

@@ -9,7 +9,8 @@ HIFDW..hif_dim_general_ledger_accounting_book
 Description:
 Primary Accounting Book
 IFRS 17 
-IFRS 4
+IFRS 4 (IFRS 4 is an International Financial Reporting Standard issued by the International Accounting Standards Board providing guidance for the accounting of insurance contracts.)
+
 
 1. Update the view and add new fields.
 Will need to add to Extract/Conform/Delivery and include in views which feed the cube.

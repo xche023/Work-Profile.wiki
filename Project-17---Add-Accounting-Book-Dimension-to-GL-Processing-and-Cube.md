@@ -1,11 +1,19 @@
 Project 17 - Add Accounting Book Dimension to GL Processing and Cube
 
+
 Tools: SSAS, SQL Server, Excel, SSRS
+
 
 Finance will soon be posting parallel journals to the IFRS 17 and/or IFRS 4 accounting books in Netsuite. There is another Primary Accounting Book label which could be used (I think for historic data). The example presented by Netsuite showed 3 pair postings by accounting book. We need to add this dimension to the GL cube so finance can filter. 
 
+
+
 New table:
+
 HIFDW..hif_dim_general_ledger_accounting_book
+
+
+
 Description:
 
 Primary Accounting Book
@@ -13,6 +21,9 @@ Primary Accounting Book
 IFRS 17 
 
 IFRS 4 (IFRS 4 is an International Financial Reporting Standard issued by the International Accounting Standards Board providing guidance for the accounting of insurance contracts.)
+
+
+
 
 
 1. Update the view and add new fields.

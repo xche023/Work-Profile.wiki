@@ -1,7 +1,9 @@
 Ando finance receives bordereaux data as below:
 
 •	Premium over multiple CSV files (broker/non broker CSV).
+
 •	Claims in an Excel file (Chris Potter).
+
 •	Receivables in a CSV file. (CAV from Ando)
 
 An SSIS package was developed that loops through the folder and extracts data for files respectively (7 policy csv files, 1 receivable CSV file, 1 claims Excel file).

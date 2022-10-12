@@ -83,6 +83,8 @@ Data is refreshed to update the pivots and copied over for review and analysis b
 
 
 10) Forward this email below to Finance team for sign-off to ensure the measures read from the CSV file are as expected 
+
+
 ![image](https://user-images.githubusercontent.com/113661608/195227804-c938c3f7-bb00-4846-87ad-1828afd77e33.png)
 
 ![image](https://user-images.githubusercontent.com/113661608/195227812-7e595a54-75b9-4492-b73a-ddf4c0535558.png)

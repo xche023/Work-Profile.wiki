@@ -25,6 +25,7 @@ An SSIS package was developed that loops through the folder and extracts data fo
 
 
 5) Open below SSIS package and Set as start-up package and execute. 
+
 EXTRACTION\hif_dts_extract_Ando_bordereaux.dtsx
 ![image](https://user-images.githubusercontent.com/113661608/195227641-659c6b2f-7b1c-41e8-86a8-f8740b4724a2.png)
 
@@ -57,6 +58,8 @@ EXEC SQL- Populate bordereaux tables
 8) Await for sign off from Finance.
 
 9) Last step is to run a query below to produce the final datasets and then manually copy over to Excel files below with various tabs setup with pre-defined pivots. 
+
+
 Query : 	analysis_debtor_report_v2.sql
 Excel files : 	Ando_finance_bordereaux_by_treaty_MM_YYYY
 rpt_fin_policy_snapshot_receivable_hollard_MM_YYYY
@@ -65,13 +68,25 @@ rpt_fin_policy_snapshot_receivable_hollard_MM_YYYY
 8) Await for sign off from Finance.
 
 9) Last step is to run a query below to produce the final datasets and then manually copy over to Excel files below with various tabs setup with pre-defined pivots. 
+
+
 Query : 	analysis_debtor_report_v2.sql
-Excel files : 	Ando_finance_bordereaux_by_treaty_MM_YYYY
+
+
+Excel files : 	
+Ando_finance_bordereaux_by_treaty_MM_YYYY
+
 rpt_fin_policy_snapshot_receivable_hollard_MM_YYYY
+
+
 ![image](https://user-images.githubusercontent.com/113661608/195227782-9ea6a8cd-73d0-47eb-8efc-8d207d9490b2.png)
 
 
+
+
 Data is refreshed to update the pivots and copied over for review and analysis by finance team.
+
+
 
 10) Forward this email below to Finance team for sign-off to ensure the measures read from the CSV file are as expected 
 ![image](https://user-images.githubusercontent.com/113661608/195227804-c938c3f7-bb00-4846-87ad-1828afd77e33.png)

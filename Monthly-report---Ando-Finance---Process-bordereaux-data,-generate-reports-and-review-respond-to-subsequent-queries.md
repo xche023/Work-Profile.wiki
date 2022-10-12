@@ -57,22 +57,14 @@ EXEC SQL- Populate bordereaux tables
 
 7) Forward this email above to Finance team for sign-off to ensure the measures read from the CSV file are as expected
 
+
 8) Await for sign off from Finance.
+
 
 9) Last step is to run a query below to produce the final datasets and then manually copy over to Excel files below with various tabs setup with pre-defined pivots. 
 
 
-Query : 	analysis_debtor_report_v2.sql
-Excel files : 	Ando_finance_bordereaux_by_treaty_MM_YYYY
-rpt_fin_policy_snapshot_receivable_hollard_MM_YYYY
-7) Forward this email above to Finance team for sign-off to ensure the measures read from the CSV file are as expected
-
-8) Await for sign off from Finance.
-
-9) Last step is to run a query below to produce the final datasets and then manually copy over to Excel files below with various tabs setup with pre-defined pivots. 
-
-
-Query : 	analysis_debtor_report_v2.sql
+Query : analysis_debtor_report_v2.sql
 
 
 Excel files : 	

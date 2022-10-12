@@ -27,6 +27,8 @@ An SSIS package was developed that loops through the folder and extracts data fo
 5) Open below SSIS package and Set as start-up package and execute. 
 
 EXTRACTION\hif_dts_extract_Ando_bordereaux.dtsx
+
+
 ![image](https://user-images.githubusercontent.com/113661608/195227641-659c6b2f-7b1c-41e8-86a8-f8740b4724a2.png)
 
 

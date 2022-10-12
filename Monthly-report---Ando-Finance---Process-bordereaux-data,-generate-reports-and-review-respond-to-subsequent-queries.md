@@ -9,6 +9,8 @@ Ando finance receives bordereaux data as below:
 An SSIS package was developed that loops through the folder and extracts data for files respectively (7 policy csv files, 1 receivable CSV file, 1 claims Excel file).
 
 
+
+
 1) Files are delivered in Ando SFTP and file operations task copies it to folder below:
 \\csxprdfs03\Departments\Hollard Business Partners\Projects & IT\IT DW & Finance\Data Warehouse\DW Support\New Partners\20160404_Ando\5_bordereaux_reports\2022-23
 
@@ -16,8 +18,11 @@ An SSIS package was developed that loops through the folder and extracts data fo
 ![image](https://user-images.githubusercontent.com/113661608/195227611-5909baed-75e7-46af-9fe7-70c3946d683d.png)
 
 
+
+
 3) The load files should be copied to below folder:
 [\\CSXDEVHWDW01\DataWarehouse\HIF-Wholesale\UAT_UPLOAD\Ando_bordereaux](file://csxdevhwdw01/DataWarehouse/HIF-Wholesale/UAT_UPLOAD/Ando_bordereaux)
+
 
 5) Open below SSIS package and Set as start-up package and execute. 
 EXTRACTION\hif_dts_extract_Ando_bordereaux.dtsx
@@ -28,12 +33,14 @@ EXTRACTION\hif_dts_extract_Ando_bordereaux.dtsx
 
 
 Update file load summary and sent out email notification
+
 ![image](https://user-images.githubusercontent.com/113661608/195227670-0690003b-502c-4234-ab6f-6ba2f9ac9390.png)
 ![image](https://user-images.githubusercontent.com/113661608/195227678-7e275ff2-9415-42fe-8996-2e5b6e1e8512.png)
 
 
 
 EXEC SQL- Populate bordereaux tables
+
 ![image](https://user-images.githubusercontent.com/113661608/195227703-c1dce20c-54b6-410e-b4e7-522ebf2a71ba.png)
 
 

@@ -72,8 +72,22 @@ A template of the XML file of club 4x4
 
 
 
+5. Fact table [HIFDW]..[hif_fact_policy_movements] 
 
-5. Create report for pricing team (Club 4x4 pricing impact monitoring report)
+![image](https://user-images.githubusercontent.com/113661608/198873233-b8527dd8-d625-42c7-9633-d19ab1f6cff8.png)
+
+![image](https://user-images.githubusercontent.com/113661608/198873239-d80b6632-ab76-4c09-88ce-a7d5bd5e1ff7.png)
+
+
+Kimball’s Dimensional Data Modelling (The Star Schema):
+![image](https://user-images.githubusercontent.com/113661608/198873255-8ccaa6bf-0a97-465c-9108-6b72234831a2.png)
+
+
+
+
+
+
+6. Create report for pricing team (Club 4x4 pricing impact monitoring report)
 ![image](https://user-images.githubusercontent.com/113661608/193811437-6284b954-6de2-465d-9109-2666b9c36c42.png)
 ![image](https://user-images.githubusercontent.com/113661608/193811448-89449f73-91e6-421f-996e-a93041301f54.png)
 

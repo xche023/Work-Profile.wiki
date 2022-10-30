@@ -1,12 +1,10 @@
-----Project Requirement: 
-1. Calculate region sales based on the country selected
-2. Among the top three provinces in terms of sales, how many stores have an average daily sales of more than 1,000?
-3. Among the top three provinces in terms of sales, what is the average unit price of each province?
-4. Among the top three provinces in terms of sales, what is the proportion of payment types in each province?
+----Project Requirement: Calculate region sales based on the country selected
 
 
 
 ----Responsibility: Write a script using spark to answer the requirement and save the result to MySQL. Then write the data to Spark On Hive.
+
+
 
 ----Skills Required: Apache Spark, MySQL, Hive
 
@@ -19,6 +17,13 @@
 
 
 
+----Code:
+![image](https://user-images.githubusercontent.com/113661608/198874546-45f351ba-9b3e-4c7d-8d78-57b25f229c64.png)
+
+
+
+
+----Result:
 ![image](https://user-images.githubusercontent.com/113661608/198524236-dc6f97d8-ed16-4733-9c4c-687d1f52be67.png)
 
 

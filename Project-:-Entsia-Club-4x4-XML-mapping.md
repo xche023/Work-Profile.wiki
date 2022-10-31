@@ -80,7 +80,8 @@ A template of the XML file of club 4x4
 
 
 Kimball’s Dimensional Data Modelling (The Star Schema):
-![image](https://user-images.githubusercontent.com/113661608/198873255-8ccaa6bf-0a97-465c-9108-6b72234831a2.png)
+![image](https://user-images.githubusercontent.com/113661608/199120441-f32a0d7d-44c1-4eeb-ac57-dc6ce5d09eb0.png)
+
 
 
 
